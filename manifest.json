@@ -1,0 +1,11 @@
+a{
+  "name": "Baatein",
+  "short_name": "Baatein",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "icons": [
+    { "src": "icon.svg", "sizes": "192x192 512x512 any", "type": "image/svg+xml" }
+  ]
+}
